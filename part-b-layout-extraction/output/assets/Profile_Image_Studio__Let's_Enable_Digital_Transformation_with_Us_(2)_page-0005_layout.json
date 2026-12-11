@@ -1,0 +1,71 @@
+{
+  "source_image": "Profile Image Studio  Let's Enable Digital Transformation with Us (2)_page-0005.jpg",
+  "canvas_width": 1920,
+  "canvas_height": 1072,
+  "blocks": [
+    {
+      "block_id": "text-block-1",
+      "text": "Jangkauan Pasar dan Kontak",
+      "bbox": {
+        "x": 95.0,
+        "y": 90.0,
+        "width": 1109.0,
+        "height": 76.0
+      },
+      "text_color_hex": "#1163a2",
+      "bg_color_hex": "#ffffff",
+      "font_size_px": 65.3,
+      "font_weight": 700,
+      "text_align": "left",
+      "line_height": 1.18
+    },
+    {
+      "block_id": "text-block-2",
+      "text": "Lokasi: JI. AKordeon, Perum.\nBumi Tunggulwulung Indah G/8,\nMalang, Jawa Timur 65143.",
+      "bbox": {
+        "x": 1200.0,
+        "y": 406.0,
+        "width": 599.0,
+        "height": 151.0
+      },
+      "text_color_hex": "#05070a",
+      "bg_color_hex": "#e9f2fa",
+      "font_size_px": 37.7,
+      "font_weight": 400,
+      "text_align": "left",
+      "line_height": 1.42
+    },
+    {
+      "block_id": "text-block-3",
+      "text": "Melayani pasar\nindustri, pemerintah,\ndan pasar\ninternasional\nglobal.",
+      "bbox": {
+        "x": 250.0,
+        "y": 520.0,
+        "width": 429.0,
+        "height": 246.0
+      },
+      "text_color_hex": "#0f283d",
+      "bg_color_hex": "#fdfefe",
+      "font_size_px": 39.6,
+      "font_weight": 700,
+      "text_align": "center",
+      "line_height": 1.22
+    },
+    {
+      "block_id": "text-block-4",
+      "text": "Website:\nprofileimage.studio",
+      "bbox": {
+        "x": 1198.0,
+        "y": 706.0,
+        "width": 370.0,
+        "height": 103.0
+      },
+      "text_color_hex": "#060709",
+      "bg_color_hex": "#ffffff",
+      "font_size_px": 34.5,
+      "font_weight": 700,
+      "text_align": "left",
+      "line_height": 1.59
+    }
+  ]
+}

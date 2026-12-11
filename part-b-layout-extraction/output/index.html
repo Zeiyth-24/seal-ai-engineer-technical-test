@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layout-Aware Text Extraction — Slide Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 32px 24px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+    }
+    p.sub {
+      margin: 0 0 28px;
+      color: #94a3b8;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: #38bdf8;
+    }
+    .card-body {
+      padding: 16px;
+    }
+    .card-title {
+      font-weight: 600;
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+    .card-meta {
+      font-size: 13px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Layout-Aware Slide Text Extraction</h1>
+    <p class="sub">Klik salah satu slide di bawah ini untuk membuka versi HTML interaktif (background bersih hasil inpainting + teks dapat diedit).</p>
+    <div class="grid">
+      
+      <a class="card" href="Profile_Image_Studio__Let's_Enable_Digital_Transformation_with_Us_(2)_page-0001.html">
+        <div class="card-body">
+          <div class="card-title">Profile Image Studio  Let's Enable Digital Transformation with Us (2)_page-0001</div>
+          <div class="card-meta">4 blok teks diekstrak · 1920×1072px</div>
+        </div>
+      </a>
+      
+      <a class="card" href="Profile_Image_Studio__Let's_Enable_Digital_Transformation_with_Us_(2)_page-0002.html">
+        <div class="card-body">
+          <div class="card-title">Profile Image Studio  Let's Enable Digital Transformation with Us (2)_page-0002</div>
+          <div class="card-meta">5 blok teks diekstrak · 1920×1072px</div>
+        </div>
+      </a>
+      
+      <a class="card" href="Profile_Image_Studio__Let's_Enable_Digital_Transformation_with_Us_(2)_page-0003.html">
+        <div class="card-body">
+          <div class="card-title">Profile Image Studio  Let's Enable Digital Transformation with Us (2)_page-0003</div>
+          <div class="card-meta">7 blok teks diekstrak · 1920×1072px</div>
+        </div>
+      </a>
+      
+      <a class="card" href="Profile_Image_Studio__Let's_Enable_Digital_Transformation_with_Us_(2)_page-0004.html">
+        <div class="card-body">
+          <div class="card-title">Profile Image Studio  Let's Enable Digital Transformation with Us (2)_page-0004</div>
+          <div class="card-meta">8 blok teks diekstrak · 1920×1072px</div>
+        </div>
+      </a>
+      
+      <a class="card" href="Profile_Image_Studio__Let's_Enable_Digital_Transformation_with_Us_(2)_page-0005.html">
+        <div class="card-body">
+          <div class="card-title">Profile Image Studio  Let's Enable Digital Transformation with Us (2)_page-0005</div>
+          <div class="card-meta">4 blok teks diekstrak · 1920×1072px</div>
+        </div>
+      </a>
+      
+    </div>
+  </div>
+</body>
+</html>

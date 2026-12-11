@@ -1,0 +1,71 @@
+{
+  "source_image": "Profile Image Studio  Let's Enable Digital Transformation with Us (2)_page-0001.jpg",
+  "canvas_width": 1920,
+  "canvas_height": 1072,
+  "blocks": [
+    {
+      "block_id": "text-block-1",
+      "text": "Profile Image Studio",
+      "bbox": {
+        "x": 106.0,
+        "y": 73.0,
+        "width": 408.0,
+        "height": 45.0
+      },
+      "text_color_hex": "#266fb4",
+      "bg_color_hex": "#012e55",
+      "font_size_px": 37.7,
+      "font_weight": 400,
+      "text_align": "left",
+      "line_height": 1.18
+    },
+    {
+      "block_id": "text-block-2",
+      "text": "Profile Image",
+      "bbox": {
+        "x": 102.0,
+        "y": 328.0,
+        "width": 815.0,
+        "height": 141.0
+      },
+      "text_color_hex": "#0379d8",
+      "bg_color_hex": "#013058",
+      "font_size_px": 116.8,
+      "font_weight": 400,
+      "text_align": "left",
+      "line_height": 1.18
+    },
+    {
+      "block_id": "text-block-3",
+      "text": "Studio",
+      "bbox": {
+        "x": 103.0,
+        "y": 471.0,
+        "width": 382.0,
+        "height": 107.0
+      },
+      "text_color_hex": "#0279d9",
+      "bg_color_hex": "#012d55",
+      "font_size_px": 86.5,
+      "font_weight": 700,
+      "text_align": "left",
+      "line_height": 1.18
+    },
+    {
+      "block_id": "text-block-4",
+      "text": "Mari Memungkinkan Transformasi\nDigital Bersama Kami",
+      "bbox": {
+        "x": 103.0,
+        "y": 614.0,
+        "width": 755.0,
+        "height": 106.0
+      },
+      "text_color_hex": "#e8fcfe",
+      "bg_color_hex": "#012e56",
+      "font_size_px": 42.8,
+      "font_weight": 400,
+      "text_align": "left",
+      "line_height": 1.31
+    }
+  ]
+}

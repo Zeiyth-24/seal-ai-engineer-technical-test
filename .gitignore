@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.local
+
+# Local data & generated caches
+part-a-multimodal-rag/data/
+*.db
+*.sqlite3
+
+# OS & Video
+.DS_Store
+*.mp4
+*.mov

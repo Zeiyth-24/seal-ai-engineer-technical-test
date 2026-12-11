@@ -1,0 +1,29 @@
+[project]
+name = "part-a-multimodal-rag"
+version = "0.1.0"
+description = "End-to-end Multimodal RAG pipeline with FastAPI, LangGraph, ChromaDB, and Gemini"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "chromadb>=1.0.0",
+    "fastapi>=0.115.0",
+    "google-genai>=1.16.0",
+    "langchain-chroma>=0.2.4",
+    "langchain-core>=0.3.60",
+    "langchain-google-genai>=2.1.5",
+    "langchain-text-splitters>=0.3.8",
+    "langgraph>=0.4.5",
+    "pydantic-settings>=2.9.0",
+    "pymupdf>=1.25.5",
+    "python-multipart>=0.0.20",
+    "uvicorn[standard]>=0.34.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=8.3.5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
